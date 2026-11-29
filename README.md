@@ -1,6 +1,6 @@
 # manifest
 
-`latest.json` lists the latest release tag and asset URLs of every ps2build component. `ps2build update` reads it instead of querying the GitHub API once per component.
+`latest.json` lists the latest release tag, asset URLs and asset SHA-256 hashes of every ps2build component. `ps2build update` reads it instead of querying the GitHub API once per component.
 
 Served at https://raw.githubusercontent.com/ps2build/manifest/main/latest.json
 
