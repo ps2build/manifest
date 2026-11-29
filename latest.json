@@ -6,23 +6,28 @@
       "assets": [
         {
           "name": "ps2build-v2026.11.11-darwin-amd64",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/ps2build-v2026.11.11-darwin-amd64"
+          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/ps2build-v2026.11.11-darwin-amd64",
+          "sha256": "746eed6f9bb7be2c6c10723de12d6292297c6b75f16ddee648df00e56b6b67cf"
         },
         {
           "name": "ps2build-v2026.11.11-darwin-arm64",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/ps2build-v2026.11.11-darwin-arm64"
+          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/ps2build-v2026.11.11-darwin-arm64",
+          "sha256": "5cc22009bc12a66471be62a598226c5ed5f3d1817f53a598af594c61ca5e9368"
         },
         {
           "name": "ps2build-v2026.11.11-linux-amd64",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/ps2build-v2026.11.11-linux-amd64"
+          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/ps2build-v2026.11.11-linux-amd64",
+          "sha256": "4b6f6e578d168b7cfe9b70f5177ac12c16737ae6475717c43089299fca2ca055"
         },
         {
           "name": "ps2build-v2026.11.11-windows-amd64.exe",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/ps2build-v2026.11.11-windows-amd64.exe"
+          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/ps2build-v2026.11.11-windows-amd64.exe",
+          "sha256": "d5bb0764bf184ef31f56663a54572437b1230f1738f3e732318f05eb3e2668f6"
         },
         {
           "name": "SHA256SUMS",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/SHA256SUMS"
+          "url": "https://github.com/ps2build/ps2build/releases/download/v2026.11.11/SHA256SUMS",
+          "sha256": "98a7fa0a81991d63b148205d389995c63bdf30d4dabfee6ae1c021f8ccfcb0ff"
         }
       ]
     },
@@ -31,15 +36,18 @@
       "assets": [
         {
           "name": "ps2-toolchain-2026.11.04-darwin-arm64.zip",
-          "url": "https://github.com/ps2build/toolchain/releases/download/v2026.11.04/ps2-toolchain-2026.11.04-darwin-arm64.zip"
+          "url": "https://github.com/ps2build/toolchain/releases/download/v2026.11.04/ps2-toolchain-2026.11.04-darwin-arm64.zip",
+          "sha256": "e8d8b7f6c9ae702b27ec305bef2cdeaec9d91a988738080380f728aebf958c0c"
         },
         {
           "name": "ps2-toolchain-2026.11.04-linux-amd64.zip",
-          "url": "https://github.com/ps2build/toolchain/releases/download/v2026.11.04/ps2-toolchain-2026.11.04-linux-amd64.zip"
+          "url": "https://github.com/ps2build/toolchain/releases/download/v2026.11.04/ps2-toolchain-2026.11.04-linux-amd64.zip",
+          "sha256": "2d269602ceddd5c430e22f92350dbbab495a14cce3b4acbe04361f522a2d5b9c"
         },
         {
           "name": "ps2-toolchain-2026.11.04-windows-amd64.zip",
-          "url": "https://github.com/ps2build/toolchain/releases/download/v2026.11.04/ps2-toolchain-2026.11.04-windows-amd64.zip"
+          "url": "https://github.com/ps2build/toolchain/releases/download/v2026.11.04/ps2-toolchain-2026.11.04-windows-amd64.zip",
+          "sha256": "91c98671ef0dbb3df698dbc094c17c7c259d493a66a4e40d8b45bb40e2106ed2"
         }
       ]
     },
@@ -48,15 +56,18 @@
       "assets": [
         {
           "name": "ps2-llvm-toolchain-2026.11.11-darwin-arm64.zip",
-          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-darwin-arm64.zip"
+          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-darwin-arm64.zip",
+          "sha256": "4d4a0ae4ff087a3defa06f5ace6cd5c507255bddb3f9793e1a1a923b4ae8df61"
         },
         {
           "name": "ps2-llvm-toolchain-2026.11.11-linux-amd64.zip",
-          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-linux-amd64.zip"
+          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-linux-amd64.zip",
+          "sha256": "28e304c601c70123b2da5e6c2a043a5ea880a0b8865af8cef345a9ea4e91f7c2"
         },
         {
           "name": "ps2-llvm-toolchain-2026.11.11-windows-amd64.zip",
-          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-windows-amd64.zip"
+          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-windows-amd64.zip",
+          "sha256": "d3e82c1d75c18130cb767387e10c3cc6cdb42bf75df1deb803fdd4bea82fe572"
         }
       ]
     },
@@ -65,15 +76,18 @@
       "assets": [
         {
           "name": "ninja-v1.13.2-darwin-arm64.zip",
-          "url": "https://github.com/ps2build/ninja/releases/download/v1.13.2/ninja-v1.13.2-darwin-arm64.zip"
+          "url": "https://github.com/ps2build/ninja/releases/download/v1.13.2/ninja-v1.13.2-darwin-arm64.zip",
+          "sha256": "94403acbb8648957366f8b045f53b9c366fada99b6b1360e6aa05f13e5f1a688"
         },
         {
           "name": "ninja-v1.13.2-linux-amd64.zip",
-          "url": "https://github.com/ps2build/ninja/releases/download/v1.13.2/ninja-v1.13.2-linux-amd64.zip"
+          "url": "https://github.com/ps2build/ninja/releases/download/v1.13.2/ninja-v1.13.2-linux-amd64.zip",
+          "sha256": "bcd1ec76407b0e841d9f4c34abfd4349eea7e88479a2cb44ce09ac98311580a4"
         },
         {
           "name": "ninja-v1.13.2-windows-amd64.zip",
-          "url": "https://github.com/ps2build/ninja/releases/download/v1.13.2/ninja-v1.13.2-windows-amd64.zip"
+          "url": "https://github.com/ps2build/ninja/releases/download/v1.13.2/ninja-v1.13.2-windows-amd64.zip",
+          "sha256": "098f7c2879d876c63a15eda2aa9cfa5a2a89a49be661e60e4cf25353bbce5087"
         }
       ]
     },
@@ -82,15 +96,18 @@
       "assets": [
         {
           "name": "tools-v2026.11.04-darwin-arm64.zip",
-          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-darwin-arm64.zip"
+          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-darwin-arm64.zip",
+          "sha256": "4b9fd388da867e0fcb7216a98f6434e595051aae7dc65733f6952529a9dc5dfc"
         },
         {
           "name": "tools-v2026.11.04-linux-amd64.zip",
-          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-linux-amd64.zip"
+          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-linux-amd64.zip",
+          "sha256": "f3aaa7ec62e1bbdc1b2d1f97c92cea9147cf099320051fea5e4665bd62ae2904"
         },
         {
           "name": "tools-v2026.11.04-windows-amd64.zip",
-          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-windows-amd64.zip"
+          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-windows-amd64.zip",
+          "sha256": "03a1372e39059eb042b277bcf1022f95b7a50f563aa941baa7441f6cca09aa42"
         }
       ]
     },
@@ -99,15 +116,18 @@
       "assets": [
         {
           "name": "vcl-v2026.11.04-darwin-arm64.zip",
-          "url": "https://github.com/ps2build/vcl/releases/download/v2026.11.04/vcl-v2026.11.04-darwin-arm64.zip"
+          "url": "https://github.com/ps2build/vcl/releases/download/v2026.11.04/vcl-v2026.11.04-darwin-arm64.zip",
+          "sha256": "87f7ed1c9090013bf1d144ad9b1960cabe60758584be4849b47c7c6a5f44d081"
         },
         {
           "name": "vcl-v2026.11.04-linux-amd64.zip",
-          "url": "https://github.com/ps2build/vcl/releases/download/v2026.11.04/vcl-v2026.11.04-linux-amd64.zip"
+          "url": "https://github.com/ps2build/vcl/releases/download/v2026.11.04/vcl-v2026.11.04-linux-amd64.zip",
+          "sha256": "1fafb3b09d8e40bf6e4b4b1a406d640d3cc34f6b94214e7241f379dcfa601886"
         },
         {
           "name": "vcl-v2026.11.04-windows-amd64.zip",
-          "url": "https://github.com/ps2build/vcl/releases/download/v2026.11.04/vcl-v2026.11.04-windows-amd64.zip"
+          "url": "https://github.com/ps2build/vcl/releases/download/v2026.11.04/vcl-v2026.11.04-windows-amd64.zip",
+          "sha256": "365804da08d9ce7e4810721b68e8be309668b81b15b89f9cf551bbb2a5d2efba"
         }
       ]
     },
@@ -116,7 +136,8 @@
       "assets": [
         {
           "name": "cmake-v2026.11.04.zip",
-          "url": "https://github.com/ps2build/cmake/releases/download/v2026.11.04/cmake-v2026.11.04.zip"
+          "url": "https://github.com/ps2build/cmake/releases/download/v2026.11.04/cmake-v2026.11.04.zip",
+          "sha256": "9dd2e5ded288f3594f03f1b279ef1a33d4e489ae81269e627cba93cc61682932"
         }
       ]
     },
@@ -125,11 +146,13 @@
       "assets": [
         {
           "name": "sdk-core-v2026.11.11-gcc.zip",
-          "url": "https://github.com/ps2build/sdk-core/releases/download/v2026.11.11/sdk-core-v2026.11.11-gcc.zip"
+          "url": "https://github.com/ps2build/sdk-core/releases/download/v2026.11.11/sdk-core-v2026.11.11-gcc.zip",
+          "sha256": "43f5c52af40293687b2e5ec8166e20cdf42fe1a2bb809cfeb7c2ad689a747753"
         },
         {
           "name": "sdk-core-v2026.11.11-llvm.zip",
-          "url": "https://github.com/ps2build/sdk-core/releases/download/v2026.11.11/sdk-core-v2026.11.11-llvm.zip"
+          "url": "https://github.com/ps2build/sdk-core/releases/download/v2026.11.11/sdk-core-v2026.11.11-llvm.zip",
+          "sha256": "8cd3fbeaf7e7fab56fef24695dcad9ffa989390a608dd755812cd842b48b628e"
         }
       ]
     },
@@ -138,11 +161,13 @@
       "assets": [
         {
           "name": "sdk-world-v2026.11.05-gcc.zip",
-          "url": "https://github.com/ps2build/sdk-world/releases/download/v2026.11.05/sdk-world-v2026.11.05-gcc.zip"
+          "url": "https://github.com/ps2build/sdk-world/releases/download/v2026.11.05/sdk-world-v2026.11.05-gcc.zip",
+          "sha256": "9f346e2029099c982a009cefa066d57eb33a15d87813746feaf516efde728784"
         },
         {
           "name": "sdk-world-v2026.11.05-llvm.zip",
-          "url": "https://github.com/ps2build/sdk-world/releases/download/v2026.11.05/sdk-world-v2026.11.05-llvm.zip"
+          "url": "https://github.com/ps2build/sdk-world/releases/download/v2026.11.05/sdk-world-v2026.11.05-llvm.zip",
+          "sha256": "c3e056ee9fe28a824ece351f978dd6ef06c8b676f964fbb2181861eee9deb6f1"
         }
       ]
     },
@@ -151,11 +176,13 @@
       "assets": [
         {
           "name": "ogg-v2026.11.11-gcc.zip",
-          "url": "https://github.com/ps2build/ogg/releases/download/v2026.11.11/ogg-v2026.11.11-gcc.zip"
+          "url": "https://github.com/ps2build/ogg/releases/download/v2026.11.11/ogg-v2026.11.11-gcc.zip",
+          "sha256": "92b9fe74d557bf2f169c7cfe135e1bc61c7e6be8d0a37b06f125e7ff86942765"
         },
         {
           "name": "ogg-v2026.11.11-llvm.zip",
-          "url": "https://github.com/ps2build/ogg/releases/download/v2026.11.11/ogg-v2026.11.11-llvm.zip"
+          "url": "https://github.com/ps2build/ogg/releases/download/v2026.11.11/ogg-v2026.11.11-llvm.zip",
+          "sha256": "7f79815f5f1faf6cdae36959aced30f0f653053ab20179caef6614df847782d8"
         }
       ]
     },
@@ -164,11 +191,13 @@
       "assets": [
         {
           "name": "vorbis-v2026.11.11-gcc.zip",
-          "url": "https://github.com/ps2build/vorbis/releases/download/v2026.11.11/vorbis-v2026.11.11-gcc.zip"
+          "url": "https://github.com/ps2build/vorbis/releases/download/v2026.11.11/vorbis-v2026.11.11-gcc.zip",
+          "sha256": "40c4fa946cf2629909a570ccd20e05a33a8c3b75d46233e9c0208e65363cd9df"
         },
         {
           "name": "vorbis-v2026.11.11-llvm.zip",
-          "url": "https://github.com/ps2build/vorbis/releases/download/v2026.11.11/vorbis-v2026.11.11-llvm.zip"
+          "url": "https://github.com/ps2build/vorbis/releases/download/v2026.11.11/vorbis-v2026.11.11-llvm.zip",
+          "sha256": "455e456dec6f57dfccc5f4eb05c1627e1334e65f56d71c6425bb351ec95ca891"
         }
       ]
     }
