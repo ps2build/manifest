@@ -132,12 +132,12 @@
       ]
     },
     "cmake": {
-      "tag": "v2026.11.04",
+      "tag": "v1.0.0",
       "assets": [
         {
-          "name": "cmake-v2026.11.04.zip",
-          "url": "https://github.com/ps2build/cmake/releases/download/v2026.11.04/cmake-v2026.11.04.zip",
-          "sha256": "9dd2e5ded288f3594f03f1b279ef1a33d4e489ae81269e627cba93cc61682932"
+          "name": "cmake-v1.0.0.zip",
+          "url": "https://github.com/ps2build/cmake/releases/download/v1.0.0/cmake-v1.0.0.zip",
+          "sha256": "e9ac0eda3da26216b4f7c42ccaf55c1c63f41ff45d8e7e9ef64f9e2399b72d2d"
         }
       ]
     },
