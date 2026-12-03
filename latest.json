@@ -52,22 +52,17 @@
       ]
     },
     "llvm-toolchain": {
-      "tag": "v2026.11.11",
+      "tag": "v1.0.0",
       "assets": [
         {
-          "name": "ps2-llvm-toolchain-2026.11.11-darwin-arm64.zip",
-          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-darwin-arm64.zip",
-          "sha256": "4d4a0ae4ff087a3defa06f5ace6cd5c507255bddb3f9793e1a1a923b4ae8df61"
+          "name": "ps2-llvm-toolchain-1.0.0-darwin-arm64.zip",
+          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v1.0.0/ps2-llvm-toolchain-1.0.0-darwin-arm64.zip",
+          "sha256": "f875ea13bdd722ff8f0e83b8b98edec5c94ca6e66f65717be2379e0e3f32334d"
         },
         {
-          "name": "ps2-llvm-toolchain-2026.11.11-linux-amd64.zip",
-          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-linux-amd64.zip",
-          "sha256": "28e304c601c70123b2da5e6c2a043a5ea880a0b8865af8cef345a9ea4e91f7c2"
-        },
-        {
-          "name": "ps2-llvm-toolchain-2026.11.11-windows-amd64.zip",
-          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v2026.11.11/ps2-llvm-toolchain-2026.11.11-windows-amd64.zip",
-          "sha256": "d3e82c1d75c18130cb767387e10c3cc6cdb42bf75df1deb803fdd4bea82fe572"
+          "name": "ps2-llvm-toolchain-1.0.0-linux-amd64.zip",
+          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v1.0.0/ps2-llvm-toolchain-1.0.0-linux-amd64.zip",
+          "sha256": "6c751ad00512307c41f9823f39138f7c9098902b08bc17334fdd0d783508bcab"
         }
       ]
     },
