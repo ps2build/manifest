@@ -63,6 +63,11 @@
           "name": "ps2-llvm-toolchain-1.0.0-linux-amd64.zip",
           "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v1.0.0/ps2-llvm-toolchain-1.0.0-linux-amd64.zip",
           "sha256": "6c751ad00512307c41f9823f39138f7c9098902b08bc17334fdd0d783508bcab"
+        },
+        {
+          "name": "ps2-llvm-toolchain-1.0.0-windows-amd64.zip",
+          "url": "https://github.com/ps2build/llvm-toolchain/releases/download/v1.0.0/ps2-llvm-toolchain-1.0.0-windows-amd64.zip",
+          "sha256": "2a247ee87a74b19e7d1f17e105814774d3d680fdd317a162f721a14d9d723633"
         }
       ]
     },
