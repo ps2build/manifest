@@ -157,47 +157,47 @@
       ]
     },
     "sdk-world": {
-      "tag": "v0.1.0",
+      "tag": "v0.2.0",
       "assets": [
         {
-          "name": "sdk-world-v0.1.0-gcc.zip",
-          "url": "https://github.com/ps2build/sdk-world/releases/download/v0.1.0/sdk-world-v0.1.0-gcc.zip",
-          "sha256": "be01b4dac7f533a128084b0911af82bb9812622d8cd99e97e0ebc3bf64cbc5e3"
+          "name": "sdk-world-v0.2.0-gcc.zip",
+          "url": "https://github.com/ps2build/sdk-world/releases/download/v0.2.0/sdk-world-v0.2.0-gcc.zip",
+          "sha256": "4b6854e6e21b2a03d1bb7594d1682679b47b553267e5c8c10a8b1862e5b2300c"
         },
         {
-          "name": "sdk-world-v0.1.0-llvm.zip",
-          "url": "https://github.com/ps2build/sdk-world/releases/download/v0.1.0/sdk-world-v0.1.0-llvm.zip",
-          "sha256": "0ac7fcab5ccc5c093b0956280fdd5164d4d24672bc7d06b4bd68c86b8a81840a"
+          "name": "sdk-world-v0.2.0-llvm.zip",
+          "url": "https://github.com/ps2build/sdk-world/releases/download/v0.2.0/sdk-world-v0.2.0-llvm.zip",
+          "sha256": "d43e1d5f4508cecf399c6e5b515e75d565fe4c7eba5f440e41356e72b94585da"
         }
       ]
     },
     "ogg": {
-      "tag": "v2026.11.11",
+      "tag": "v2026.12.18",
       "assets": [
         {
-          "name": "ogg-v2026.11.11-gcc.zip",
-          "url": "https://github.com/ps2build/ogg/releases/download/v2026.11.11/ogg-v2026.11.11-gcc.zip",
-          "sha256": "92b9fe74d557bf2f169c7cfe135e1bc61c7e6be8d0a37b06f125e7ff86942765"
+          "name": "ogg-v2026.12.18-gcc.zip",
+          "url": "https://github.com/ps2build/ogg/releases/download/v2026.12.18/ogg-v2026.12.18-gcc.zip",
+          "sha256": "9bf34469819348226da1b3f716b9c3a1f3ab24616b24c290819fb75bcb9543dd"
         },
         {
-          "name": "ogg-v2026.11.11-llvm.zip",
-          "url": "https://github.com/ps2build/ogg/releases/download/v2026.11.11/ogg-v2026.11.11-llvm.zip",
-          "sha256": "7f79815f5f1faf6cdae36959aced30f0f653053ab20179caef6614df847782d8"
+          "name": "ogg-v2026.12.18-llvm.zip",
+          "url": "https://github.com/ps2build/ogg/releases/download/v2026.12.18/ogg-v2026.12.18-llvm.zip",
+          "sha256": "b1d1b83ce93f4c5a1b4209c348cd8d9fc98d841849ce298ca31364bec2e142b8"
         }
       ]
     },
     "vorbis": {
-      "tag": "v2026.11.11",
+      "tag": "v2026.12.18",
       "assets": [
         {
-          "name": "vorbis-v2026.11.11-gcc.zip",
-          "url": "https://github.com/ps2build/vorbis/releases/download/v2026.11.11/vorbis-v2026.11.11-gcc.zip",
-          "sha256": "40c4fa946cf2629909a570ccd20e05a33a8c3b75d46233e9c0208e65363cd9df"
+          "name": "vorbis-v2026.12.18-gcc.zip",
+          "url": "https://github.com/ps2build/vorbis/releases/download/v2026.12.18/vorbis-v2026.12.18-gcc.zip",
+          "sha256": "96cda17b81ffe94a043877775f1bb9b9e5d69ac71d9c4df56620a822b9c50b90"
         },
         {
-          "name": "vorbis-v2026.11.11-llvm.zip",
-          "url": "https://github.com/ps2build/vorbis/releases/download/v2026.11.11/vorbis-v2026.11.11-llvm.zip",
-          "sha256": "455e456dec6f57dfccc5f4eb05c1627e1334e65f56d71c6425bb351ec95ca891"
+          "name": "vorbis-v2026.12.18-llvm.zip",
+          "url": "https://github.com/ps2build/vorbis/releases/download/v2026.12.18/vorbis-v2026.12.18-llvm.zip",
+          "sha256": "f327226528d1b86e3a938cc9fea2e9192897cf20b42653e61ef56c161e9a254b"
         }
       ]
     }
