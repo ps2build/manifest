@@ -157,17 +157,17 @@
       ]
     },
     "sdk-world": {
-      "tag": "v0.2.0",
+      "tag": "v0.2.1",
       "assets": [
         {
-          "name": "sdk-world-v0.2.0-gcc.zip",
-          "url": "https://github.com/ps2build/sdk-world/releases/download/v0.2.0/sdk-world-v0.2.0-gcc.zip",
-          "sha256": "4b6854e6e21b2a03d1bb7594d1682679b47b553267e5c8c10a8b1862e5b2300c"
+          "name": "sdk-world-v0.2.1-gcc.zip",
+          "url": "https://github.com/ps2build/sdk-world/releases/download/v0.2.1/sdk-world-v0.2.1-gcc.zip",
+          "sha256": "a01c8b320e70c5657f2c959582386078140275fa86802353eab6cd5b30d6c535"
         },
         {
-          "name": "sdk-world-v0.2.0-llvm.zip",
-          "url": "https://github.com/ps2build/sdk-world/releases/download/v0.2.0/sdk-world-v0.2.0-llvm.zip",
-          "sha256": "d43e1d5f4508cecf399c6e5b515e75d565fe4c7eba5f440e41356e72b94585da"
+          "name": "sdk-world-v0.2.1-llvm.zip",
+          "url": "https://github.com/ps2build/sdk-world/releases/download/v0.2.1/sdk-world-v0.2.1-llvm.zip",
+          "sha256": "58a7c0e561afde92ce0a855a8191dee5d11e4f4e2d91a555da671ae4cfa1e183"
         }
       ]
     },
