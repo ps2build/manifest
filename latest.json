@@ -142,17 +142,17 @@
       ]
     },
     "sdk-core": {
-      "tag": "v0.1.0",
+      "tag": "v0.1.1",
       "assets": [
         {
-          "name": "sdk-core-v0.1.0-gcc.zip",
-          "url": "https://github.com/ps2build/sdk-core/releases/download/v0.1.0/sdk-core-v0.1.0-gcc.zip",
-          "sha256": "60160b642dd7f046eaf98389e49b169e1646f662bd3cbcee30652e9c4de34c44"
+          "name": "sdk-core-v0.1.1-gcc.zip",
+          "url": "https://github.com/ps2build/sdk-core/releases/download/v0.1.1/sdk-core-v0.1.1-gcc.zip",
+          "sha256": "50bd560b24df2cc1d86341b1882d5ab1f8430c5cd1f4a08b926a7d22ef135f67"
         },
         {
-          "name": "sdk-core-v0.1.0-llvm.zip",
-          "url": "https://github.com/ps2build/sdk-core/releases/download/v0.1.0/sdk-core-v0.1.0-llvm.zip",
-          "sha256": "26ac807949483e39cd2726f14029e63fe631f28238c568c95930830bedf31b30"
+          "name": "sdk-core-v0.1.1-llvm.zip",
+          "url": "https://github.com/ps2build/sdk-core/releases/download/v0.1.1/sdk-core-v0.1.1-llvm.zip",
+          "sha256": "82d30159958881ff4c3b860c9c5bb4857585748fa387df5682456b40a5c1d235"
         }
       ]
     },
