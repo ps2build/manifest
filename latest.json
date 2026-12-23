@@ -2,32 +2,32 @@
   "version": 1,
   "components": {
     "ps2build": {
-      "tag": "v1.0.0",
+      "tag": "v1.1.0",
       "assets": [
         {
-          "name": "ps2build-v1.0.0-darwin-amd64",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v1.0.0/ps2build-v1.0.0-darwin-amd64",
-          "sha256": "3a4e4519edd91ec0091da95176901af802929fb770fd8bf6548c43ec8e9cb573"
+          "name": "ps2build-v1.1.0-darwin-amd64",
+          "url": "https://github.com/ps2build/ps2build/releases/download/v1.1.0/ps2build-v1.1.0-darwin-amd64",
+          "sha256": "9c2e2895a404c648b31c98faf7a0065acae2f91e2599fee8456337b345ed723a"
         },
         {
-          "name": "ps2build-v1.0.0-darwin-arm64",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v1.0.0/ps2build-v1.0.0-darwin-arm64",
-          "sha256": "a572bdbdcaaf56c51a7e1e19e13129f9993c9bbaae8f243ac69f83114612082e"
+          "name": "ps2build-v1.1.0-darwin-arm64",
+          "url": "https://github.com/ps2build/ps2build/releases/download/v1.1.0/ps2build-v1.1.0-darwin-arm64",
+          "sha256": "7e11076d1db2b475740dd8c74d4536ca41868aded4c218ec54d1209ab908427c"
         },
         {
-          "name": "ps2build-v1.0.0-linux-amd64",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v1.0.0/ps2build-v1.0.0-linux-amd64",
-          "sha256": "cb349320503f7ea733974f061d030f99598df0d9601c3c20602ba0e6d753d73b"
+          "name": "ps2build-v1.1.0-linux-amd64",
+          "url": "https://github.com/ps2build/ps2build/releases/download/v1.1.0/ps2build-v1.1.0-linux-amd64",
+          "sha256": "aec11e6d421aebe00027cede6472cf514ba1a4715ce667809e9c0d4ea730acf2"
         },
         {
-          "name": "ps2build-v1.0.0-windows-amd64.exe",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v1.0.0/ps2build-v1.0.0-windows-amd64.exe",
-          "sha256": "a097a691e73b5d770f6015c3cfdcdf496e78dc4b47572860bcce25276fc52fe7"
+          "name": "ps2build-v1.1.0-windows-amd64.exe",
+          "url": "https://github.com/ps2build/ps2build/releases/download/v1.1.0/ps2build-v1.1.0-windows-amd64.exe",
+          "sha256": "3125744e1a56df18d6d43d56586ce051bb700ca4da0ff1663e055a6c948bca0f"
         },
         {
           "name": "SHA256SUMS",
-          "url": "https://github.com/ps2build/ps2build/releases/download/v1.0.0/SHA256SUMS",
-          "sha256": "6740202e44e19e32b62fc62bffab213fca72bdcd62b403ab4a55e429fbc20fcf"
+          "url": "https://github.com/ps2build/ps2build/releases/download/v1.1.0/SHA256SUMS",
+          "sha256": "d2acef3fa141d26ada565626d7fdfb027a5a891d65e6ffe70e55f8741438c254"
         }
       ]
     },
@@ -92,22 +92,22 @@
       ]
     },
     "tools": {
-      "tag": "v2026.11.04",
+      "tag": "v1.0.0",
       "assets": [
         {
-          "name": "tools-v2026.11.04-darwin-arm64.zip",
-          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-darwin-arm64.zip",
-          "sha256": "4b9fd388da867e0fcb7216a98f6434e595051aae7dc65733f6952529a9dc5dfc"
+          "name": "tools-v1.0.0-darwin-arm64.zip",
+          "url": "https://github.com/ps2build/tools/releases/download/v1.0.0/tools-v1.0.0-darwin-arm64.zip",
+          "sha256": "adcbd415ddbb839677fc3f082045cfb7c60571fd0ada32a5def363f02414ed1a"
         },
         {
-          "name": "tools-v2026.11.04-linux-amd64.zip",
-          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-linux-amd64.zip",
-          "sha256": "f3aaa7ec62e1bbdc1b2d1f97c92cea9147cf099320051fea5e4665bd62ae2904"
+          "name": "tools-v1.0.0-linux-amd64.zip",
+          "url": "https://github.com/ps2build/tools/releases/download/v1.0.0/tools-v1.0.0-linux-amd64.zip",
+          "sha256": "59991a8d7c320256cd082a86b8b44eadc592765ae845ce33e6805a9b30539162"
         },
         {
-          "name": "tools-v2026.11.04-windows-amd64.zip",
-          "url": "https://github.com/ps2build/tools/releases/download/v2026.11.04/tools-v2026.11.04-windows-amd64.zip",
-          "sha256": "03a1372e39059eb042b277bcf1022f95b7a50f563aa941baa7441f6cca09aa42"
+          "name": "tools-v1.0.0-windows-amd64.zip",
+          "url": "https://github.com/ps2build/tools/releases/download/v1.0.0/tools-v1.0.0-windows-amd64.zip",
+          "sha256": "024cb3e88722c78b6e328110322aa32f1500927be6e9bd3dc7dea26693cb69cc"
         }
       ]
     },
